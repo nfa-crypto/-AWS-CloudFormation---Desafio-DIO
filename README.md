@@ -30,8 +30,6 @@ O **AWS Management Console** é a **interface gráfica da Amazon Web Services**,
 
 ---
 
-## ⚙️ Tarefas Realizadas
-
 Durante o desenvolvimento deste laboratório, foram executadas as seguintes etapas:
 
 A parte mais importante do processo é fazer o acesso ao **CloudFormation**, que pode ser encontrado através da barra de pesquisa da AWS.
@@ -79,9 +77,7 @@ Agora podemos seguir com o passo a passo técnico:
 - Gerenciamento e validação de recursos via **AWS Management Console**.
 
 ---
-
-## 💬 Considerações Finais
-
+## 👩‍💻Considerações Finais
 - Este desafio aumentou minha compreensão sobre a grandeza e o potencial da **AWS**;  
 - A AWS oferece um conjunto completo de recursos: é possível não apenas criar uma máquina virtual, mas também **gerenciar, monitorar e otimizar** toda a infraestrutura;  
 - Minhas maiores dificuldades foram entender alguns **termos técnicos** e **programar os templates em YAML**, mas sigo confiante — estou apenas começando minha trilha nesse novo mundo da nuvem 🌍.
